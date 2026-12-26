@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="PIKA 喜潔淨，台北・新北・桃園・新竹居家清潔、裝潢細清、收納除蟎與家電清洗，費用事前確認，線上 1 分鐘填好需求。">
+<meta name="theme-color" content="#0d7a66">
+<meta property="og:title" content="PIKA 喜潔淨｜居家清潔・收納">
+<meta property="og:description" content="回家，應該是放鬆的開始，不是家事的開始。">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('anim')</script>
+<title>PIKA 喜潔淨｜居家清潔・收納（官網預覽 Demo）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mint:#0d7a66; --mint-deep:#0a5c4e; --mint-soft:#e3f4ee; --mint-mid:#bfe6da;
+  --ink:#17352f; --muted:#5b726c; --line:#dcebe5; --sun:#f5b921; --white:#fff;
+  --radius:20px; --shadow:0 14px 34px rgba(13,90,74,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#fbfefd;line-height:1.65;
+  padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 74px)}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,select,input,summary{min-height:44px;font:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo-bar{background:var(--ink);color:#d9f2e9;text-align:center;font-size:.82rem;padding:8px 16px;letter-spacing:.04em}
+.demo-bar b{color:var(--sun)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;padding-top:10px;padding-bottom:10px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:1.12rem}
+.logo .mark{width:42px;height:42px;border-radius:50%;background:var(--mint-soft);display:grid;place-items:center;flex:none}
+.logo small{display:block;font-size:.68rem;font-weight:700;color:var(--mint);letter-spacing:.28em}
+.nav nav{display:none;gap:4px;margin-left:auto}
+.nav nav a{text-decoration:none;font-weight:700;font-size:.95rem;padding:10px 12px;border-radius:999px}
+.nav nav a:hover{background:var(--mint-soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;text-decoration:none;
+  font-weight:900;border-radius:999px;padding:13px 26px;font-size:1rem;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--mint);color:#fff;box-shadow:0 10px 22px rgba(13,122,102,.32)}
+.btn-primary:hover{background:var(--mint-deep)}
+.btn-ghost{background:#fff;color:var(--mint-deep);border:2px solid var(--mint-mid)}
+.btn-sun{background:var(--sun);color:#4a3200;box-shadow:0 10px 22px rgba(245,185,33,.35)}
+.nav .btn{margin-left:auto;padding:10px 20px}
+@media(min-width:860px){.nav nav{display:flex}.nav .btn{margin-left:8px}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--mint-soft),#fbfefd 88%)}
+.hero::before,.hero::after{content:"✦";position:absolute;color:var(--sun);opacity:.55;font-size:26px}
+.hero::before{top:34px;left:6%}.hero::after{top:110px;right:5%;font-size:18px}
+.hero-grid{display:grid;gap:30px;padding-top:44px;padding-bottom:52px;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.05fr .95fr;padding-top:64px;padding-bottom:72px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--mint-mid);color:var(--mint-deep);
+  font-weight:900;font-size:.86rem;padding:6px 14px;border-radius:999px}
+h1{font-size:clamp(2.1rem,6.4vw,3.5rem);line-height:1.18;margin:18px 0 14px;font-weight:900;letter-spacing:.01em}
+h1 .hl{color:var(--mint);position:relative;white-space:nowrap}
+h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:10px;background:rgba(245,185,33,.45);border-radius:6px;z-index:-1}
+.lede{font-size:1.06rem;color:var(--muted);margin:0 0 22px;max-width:34em}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.areas li{background:#fff;border:1.5px solid var(--mint-mid);border-radius:999px;padding:5px 16px;font-weight:900;color:var(--mint-deep)}
+.areas li::before{content:"📍 ";font-size:.85em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.rating{display:flex;align-items:center;gap:10px;margin-top:24px;font-weight:700;color:var(--muted);font-size:.94rem}
+.rating .stars{color:var(--sun);letter-spacing:2px;font-size:1.05rem}
+.rating b{color:var(--ink);font-size:1.15rem}
+.hero-photo{position:relative}
+.hero-photo img{border-radius:28px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:var(--shadow)}
+.float-card{position:absolute;background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px 16px;font-weight:900;font-size:.92rem;display:flex;gap:10px;align-items:center}
+.float-card small{display:block;font-weight:500;color:var(--muted);font-size:.78rem}
+.fc1{left:-6px;bottom:26px}.fc2{right:-4px;top:22px}
+@media(min-width:900px){.fc1{left:-26px}.fc2{right:-14px}}
+.photo-note{font-size:.76rem;color:var(--muted);margin-top:10px;text-align:right}
+
+/* trust strip */
+.trust{display:grid;gap:14px;padding-top:8px;padding-bottom:6px}
+@media(min-width:820px){.trust{grid-template-columns:repeat(3,1fr)}}
+.trust div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.trust .ic{font-size:1.5rem}
+.trust h3{margin:6px 0 4px;font-size:1.05rem}
+.trust p{margin:0;color:var(--muted);font-size:.94rem}
+
+section{padding:56px 0 8px}
+.sec-head{max-width:640px;margin-bottom:28px}
+.sec-head .tag{color:var(--mint);font-weight:900;letter-spacing:.22em;font-size:.8rem}
+.sec-head h2{font-size:clamp(1.6rem,4.6vw,2.3rem);margin:8px 0 8px;font-weight:900;line-height:1.3}
+.sec-head p{color:var(--muted);margin:0}
+
+/* services */
+.svc-grid{display:grid;gap:18px}
+@media(min-width:820px){.svc-grid{grid-template-columns:1fr 1fr}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.svc .ph{height:190px;object-fit:cover;width:100%}
+.svc .body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.svc h3{margin:0;font-size:1.28rem;display:flex;align-items:center;gap:10px}
+.svc .desc{margin:0;color:var(--muted);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.chip{border:1.5px solid var(--mint-mid);background:var(--mint-soft);color:var(--mint-deep);font-weight:900;
+  border-radius:999px;padding:9px 16px;cursor:pointer;font-size:.94rem;transition:background .15s,color .15s}
+.chip:hover,.chip:focus-visible{background:var(--mint);color:#fff}
+.chip-hint{font-size:.8rem;color:var(--muted)}
+
+/* booking */
+.booking{background:linear-gradient(160deg,var(--mint-deep),var(--mint));border-radius:32px;padding:34px 22px;color:#fff;margin-top:8px}
+@media(min-width:900px){.booking{padding:48px}}
+.booking .tag{color:var(--sun);font-weight:900;letter-spacing:.22em;font-size:.8rem}
+.booking h2{font-size:clamp(1.6rem,4.6vw,2.3rem);margin:8px 0 8px;font-weight:900}
+.booking .sub{color:#cdeee3;margin:0 0 28px;max-width:38em}
+.book-grid{display:grid;gap:20px}
+@media(min-width:900px){.book-grid{grid-template-columns:1.25fr .75fr}}
+.form-card{background:#fff;color:var(--ink);border-radius:24px;padding:24px}
+.field{margin-bottom:18px}
+.field label,.field legend{font-weight:900;font-size:.95rem;display:block;margin-bottom:8px}
+fieldset.field{border:0;padding:0;margin-left:0;margin-right:0}
+select,input[type="date"]{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:11px 14px;background:#fff;color:var(--ink);font-size:1rem}
+select:focus,input:focus{outline:2px solid var(--mint-mid);border-color:var(--mint)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+input[type="range"]{width:100%;accent-color:var(--mint);height:36px}
+.range-row{display:flex;align-items:center;gap:14px}
+.range-val{font-weight:900;color:var(--mint-deep);white-space:nowrap;font-size:1.05rem}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{margin:0;cursor:pointer}
+.seg input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+.seg span{display:inline-flex;align-items:center;min-height:44px;padding:9px 18px;border:1.5px solid var(--line);border-radius:999px;font-weight:700;color:var(--muted)}
+.seg input:checked+span{background:var(--mint);border-color:var(--mint);color:#fff}
+.seg input:focus-visible+span{outline:2px solid var(--sun);outline-offset:2px}
+.addons{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.addons{grid-template-columns:1fr}}
+.addons label{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;font-weight:700;margin:0;min-height:52px}
+.addons input{width:20px;height:20px;accent-color:var(--mint);flex:none}
+.addons label:has(input:checked){border-color:var(--mint);background:var(--mint-soft)}
+.summary{background:rgba(255,255,255,.12);border:1.5px dashed rgba(255,255,255,.45);border-radius:24px;padding:24px;display:flex;flex-direction:column}
+.summary h3{margin:0 0 16px;font-size:1.1rem}
+.summary dl{margin:0;display:grid;gap:12px}
+.summary .row{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid rgba(255,255,255,.18);padding-bottom:10px}
+.summary dt{color:#bfe6da;font-size:.9rem;flex:none}
+.summary dd{margin:0;font-weight:900;text-align:right}
+.summary .note{font-size:.84rem;color:#cdeee3;margin:16px 0}
+.summary .btn{width:100%}
+.summary .btn+.btn{margin-top:10px}
+.btn-outline-w{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
+.done{display:none;background:#fff;color:var(--ink);border-radius:24px;padding:28px;text-align:center}
+.done.show{display:block}
+.done .big{font-size:2.4rem}
+.done h3{margin:8px 0 6px;font-size:1.3rem}
+.done p{color:var(--muted);margin:0 0 18px}
+.done pre{white-space:pre-wrap;text-align:left;background:var(--mint-soft);border-radius:14px;padding:16px;font-family:inherit;font-size:.94rem;margin:0 0 18px}
+
+/* process */
+.steps{display:grid;gap:14px;counter-reset:step}
+@media(min-width:820px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;position:relative}
+.step .num{font-family:"Baloo 2",sans-serif;font-size:2rem;font-weight:800;color:var(--mint-mid);line-height:1}
+.step h3{margin:10px 0 6px;font-size:1.08rem}
+.step p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* reviews */
+.review-grid{display:grid;gap:18px}
+@media(min-width:820px){.review-grid{grid-template-columns:.8fr 1.2fr}}
+.score-card{background:var(--mint-soft);border-radius:24px;padding:30px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.score-card .score{font-family:"Baloo 2",sans-serif;font-size:3.6rem;font-weight:800;color:var(--mint-deep);line-height:1}
+.score-card .stars{color:var(--sun);font-size:1.4rem;letter-spacing:4px}
+.score-card p{margin:4px 0 0;color:var(--muted);font-weight:700}
+.quote-stack{display:grid;gap:14px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.quote .stars{color:var(--sun);letter-spacing:3px}
+.quote p{margin:8px 0 6px;color:var(--muted)}
+.quote .who{font-weight:900;font-size:.9rem;color:var(--ink)}
+
+/* recruit */
+.recruit{background:#fff8e8;border:1.5px solid #f3dfae;border-radius:32px;padding:34px 22px;margin-top:8px}
+@media(min-width:900px){.recruit{padding:48px}}
+.recruit .tag{color:#b97f06;font-weight:900;letter-spacing:.22em;font-size:.8rem}
+.recruit h2{font-size:clamp(1.6rem,4.6vw,2.3rem);margin:8px 0 8px;font-weight:900}
+.recruit .sub{color:#7a6a45;margin:0 0 26px;max-width:40em}
+.perks{display:grid;gap:14px;margin-bottom:28px}
+@media(min-width:820px){.perks{grid-template-columns:repeat(4,1fr)}}
+.perk{background:#fff;border-radius:var(--radius);padding:22px;border:1px solid #f3dfae}
+.perk .big{font-family:"Baloo 2","Noto Sans TC",sans-serif;font-size:1.7rem;font-weight:800;color:#b97f06;line-height:1.2}
+.perk h3{margin:6px 0 4px;font-size:1rem}
+.perk p{margin:0;color:var(--muted);font-size:.88rem}
+
+/* faq + contact */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:900;padding:16px 20px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--mint);font-weight:900;flex:none}
+.faq details[open] summary::after{content:"－"}
+.faq .a{padding:0 20px 18px;color:var(--muted);margin:0}
+.contact{background:var(--ink);color:#e6f5f0;border-radius:32px;padding:38px 24px;margin:48px 0 0;text-align:center}
+@media(min-width:900px){.contact{padding:54px 48px}}
+.contact h2{font-size:clamp(1.6rem,4.6vw,2.2rem);margin:0 0 10px;font-weight:900;color:#fff}
+.contact p{color:#b9d8cf;margin:0 auto 26px;max-width:36em}
+.contact-grid{display:grid;gap:12px;max-width:760px;margin:0 auto 28px;text-align:left}
+@media(min-width:700px){.contact-grid{grid-template-columns:repeat(3,1fr)}}
+.contact-grid div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 18px}
+.contact-grid small{display:block;color:#8fb8ad;font-weight:700;margin-bottom:2px}
+.contact-grid b{color:#fff;word-break:break-all}
+.contact-grid a{color:#fff}
+.tbd{color:var(--sun);font-weight:900}
+footer{padding:34px 0 10px;color:var(--muted);font-size:.86rem;text-align:center}
+footer b{color:var(--ink)}
+
+/* sticky mobile cta */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-top:1px solid var(--line);padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.sticky-cta .btn{width:100%}
+@media(min-width:860px){.sticky-cta{display:none}body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);background:var(--ink);color:#fff;font-weight:700;
+  padding:12px 22px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:80;max-width:92vw;text-align:center;font-size:.94rem}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.toast{transition:none}}
+
+/* ===== 輕量動畫：只動 transform / translate / opacity；使用者設定「減少動態」時全部關閉 ===== */
+html{scroll-padding-top:24px}
+h1{isolation:isolate}
+.bubbles{display:none}
+@media(prefers-reduced-motion:no-preference){
+  .hero::before,.hero::after{animation:twinkle 3.2s ease-in-out infinite}
+  .hero::after{animation-delay:1.4s}
+  .logo .mark{transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
+  .logo:hover .mark{transform:rotate(-12deg) scale(1.08)}
+
+  /* 首屏依序進場 */
+  .hero-grid>div:first-child>*{animation:rise .7s cubic-bezier(.22,.8,.3,1) backwards}
+  .hero-grid>div:first-child>:nth-child(2){animation-delay:.08s}
+  .hero-grid>div:first-child>:nth-child(3){animation-delay:.18s}
+  .hero-grid>div:first-child>:nth-child(4){animation-delay:.26s}
+  .hero-grid>div:first-child>:nth-child(5){animation-delay:.34s}
+  .hero-grid>div:first-child>:nth-child(6){animation-delay:.42s}
+  .hero-photo>img{animation:rise .8s .12s cubic-bezier(.22,.8,.3,1) backwards}
+  h1 .hl::after{transform-origin:left;animation:swipe .7s .75s cubic-bezier(.6,0,.2,1) backwards}
+  .float-card{animation:pop .5s .8s cubic-bezier(.34,1.56,.64,1) backwards,bob 5s 1.3s ease-in-out infinite}
+  .fc2{animation-delay:1s,1.9s}
+
+  /* 首屏泡泡 */
+  .hero-grid{position:relative;z-index:1}
+  .bubbles{display:block;position:absolute;inset:0;pointer-events:none}
+  .bubbles i{position:absolute;bottom:-40px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;
+    border:1.5px solid rgba(13,122,102,.22);background:radial-gradient(circle at 32% 28%,#fff 0 12%,rgba(255,255,255,.35) 30%,rgba(191,230,218,.28));
+    opacity:0;animation:bubble var(--t) var(--d) linear infinite}
+
+  /* 卡片 hover 與按鈕 */
+  .trust>div,.svc,.step,.perk,.quote{transition:transform .25s,box-shadow .25s}
+  @media(hover:hover){
+    .trust>div:hover,.svc:hover,.step:hover,.perk:hover,.quote:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .btn:hover{transform:translateY(-2px)}
+    .btn:active{transform:scale(.98)}
+    .svc .ph{transition:transform .6s cubic-bezier(.22,.8,.3,1)}
+    .svc:hover .ph{transform:scale(1.05)}
+  }
+  .faq details[open] .a{animation:rise .3s ease-out}
+  .done.show .big{animation:pop .6s cubic-bezier(.34,1.56,.64,1)}
+  .summary dd.bump{animation:bump .35s ease-out}
+
+  /* 捲動進場 */
+  .anim .reveal{opacity:0;translate:0 26px}
+  .anim .reveal.in{opacity:1;translate:0 0;transition:opacity .6s var(--rd,0s),translate .6s var(--rd,0s) cubic-bezier(.22,.8,.3,1),transform .25s,box-shadow .25s}
+}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+@keyframes pop{from{opacity:0;transform:scale(.7)}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes twinkle{50%{opacity:1;transform:scale(1.35) rotate(20deg)}}
+@keyframes swipe{from{transform:scaleX(0)}}
+@keyframes bump{40%{transform:scale(1.12)}}
+@keyframes bubble{0%{opacity:0;transform:translate(0,0)}12%{opacity:.9}50%{transform:translate(18px,-340px)}85%{opacity:.6}100%{opacity:0;transform:translate(-8px,-700px)}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">✦ <b>官網預覽 Demo</b> ✦ 照片為示意，正式版可換真實案場照與聯絡資訊</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="PIKA 喜潔淨首頁">
+      <span class="mark" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 2l1.6 3.4L19 7l-3.4 1.6L14 12l-1.6-3.4L9 7l3.4-1.6L14 2z" fill="#f5b921"/><circle cx="10" cy="17" r="1.8" fill="#0a5c4e"/><circle cx="18" cy="17" r="1.8" fill="#0a5c4e"/><path d="M8.5 21.5c1.6 1.8 3.4 2.7 5.5 2.7s3.9-.9 5.5-2.7" stroke="#0a5c4e" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </span>
+      <span>PIKA 喜潔淨<small>LOVE CLEAN</small></span>
+    </a>
+    <nav aria-label="主選單">
+      <a href="#services">服務項目</a>
+      <a href="#booking">線上預約</a>
+      <a href="#process">服務流程</a>
+      <a href="#reviews">客戶評價</a>
+      <a href="#recruit">夥伴招募</a>
+      <a href="#faq">常見問題</a>
+    </nav>
+    <a class="btn btn-primary" href="#booking">線上預約</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="bubbles" aria-hidden="true"><i style="--x:4%;--s:22px;--t:13s;--d:0s"></i><i style="--x:17%;--s:12px;--t:10s;--d:4s"></i><i style="--x:33%;--s:28px;--t:15s;--d:7s"></i><i style="--x:49%;--s:14px;--t:11s;--d:2s"></i><i style="--x:63%;--s:20px;--t:14s;--d:9s"></i><i style="--x:78%;--s:12px;--t:10s;--d:5s"></i><i style="--x:93%;--s:30px;--t:16s;--d:1s"></i></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">🧹 清潔・收納・生活</span>
+        <h1>回家，應該是<br><span class="hl">放鬆的開始</span>，<br>不是家事的開始</h1>
+        <p class="lede">PIKA 喜潔淨分享真實案場與清潔職人日常，依你的家庭空間與生活習慣安排方案——廚房油污、浴室水垢、灰塵毛髮，交給我們，你只要享受乾淨。</p>
+        <ul class="areas" aria-label="服務地區">
+          <li>台北</li><li>新北</li><li>桃園</li><li>新竹</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#booking">線上預約估價 →</a>
+          <a class="btn btn-ghost" href="#services">看服務項目</a>
+        </div>
+        <div class="rating">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span><b>5.0</b> PRO360 客戶評價（2 則）</span>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/hero.jpg" fetchpriority="high" alt="清潔人員在明亮客廳進行居家清潔（示意照片）">
+        <div class="float-card fc1"><span aria-hidden="true">🙋</span><span>可指定清潔人員<small>男性／女性皆可指定</small></span></div>
+        <div class="float-card fc2"><span aria-hidden="true">🧾</span><span>費用事前確認<small>清楚透明，不事後加價</small></span></div>
+        <p class="photo-note">照片為示意，正式版可換 PIKA 真實案場照</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="trust">
+      <div><span class="ic" aria-hidden="true">🏠</span><h3>依生活習慣安排方案</h3><p>不是制式打掃，而是依你的家庭空間與生活習慣，安排最適合的清潔方案。</p></div>
+      <div><span class="ic" aria-hidden="true">✨</span><h3>盯緊最難清的地方</h3><p>廚房油污、浴室水垢、灰塵與毛髮——日常最困擾的角落，正是我們的重點。</p></div>
+      <div><span class="ic" aria-hidden="true">🤝</span><h3>費用事前確認</h3><p>服務前先確認費用，清楚透明；也可指定男性或女性清潔人員，安心又自在。</p></div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">SERVICES</span>
+        <h2>你需要的清潔，我們都有</h2>
+        <p>從日常居家清潔到搬家前後的大工程，一次到位。點選任一服務，即可帶入下方預約表單。</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <img class="ph" loading="lazy" src="assets/hero.jpg" alt="居家清潔示意照片">
+          <div class="body">
+            <h3>🧹 居家清潔</h3>
+            <p class="desc">日常維持、定期打掃到年節大掃除，讓家隨時保持舒服的狀態。</p>
+            <div class="chips">
+              <button class="chip" data-service="居家清潔">居家清潔</button>
+              <button class="chip" data-service="深度清潔">深度清潔</button>
+              <button class="chip" data-service="大掃除">大掃除</button>
+            </div>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="body" style="padding-top:26px">
+            <h3>📦 搬家・裝潢清潔</h3>
+            <p class="desc">裝潢後的粉塵、退租前的復原、入住前的徹底清潔——交屋入住都安心。</p>
+            <div class="chips">
+              <button class="chip" data-service="裝潢細清">裝潢細清</button>
+              <button class="chip" data-service="退租清潔">退租清潔</button>
+              <button class="chip" data-service="入住清潔">入住清潔</button>
+              <button class="chip" data-service="空屋清潔">空屋清潔</button>
+            </div>
+            <p class="chip-hint">💡 正式版可在此放真實案場前後對照照，說服力最強。</p>
+          </div>
+        </article>
+        <article class="svc">
+          <img class="ph" loading="lazy" src="assets/organize.jpg" alt="整齊收納的衣櫃空間（示意照片）">
+          <div class="body">
+            <h3>🗄️ 收納・除蟎</h3>
+            <p class="desc">東西有自己的位置，家自然就整齊；床墊除蟎，讓睡眠更安心。</p>
+            <div class="chips">
+              <button class="chip" data-service="居家收納">居家收納</button>
+              <button class="chip" data-service="床墊除蟎">床墊除蟎</button>
+            </div>
+          </div>
+        </article>
+        <article class="svc">
+          <img class="ph" loading="lazy" src="assets/aircon.jpg" alt="冷氣清洗作業示意照片">
+          <div class="body">
+            <h3>❄️ 家電清洗</h3>
+            <p class="desc">冷氣、洗衣機與小家電深層清洗，吹得涼、洗得乾淨，用得更久。</p>
+            <div class="chips">
+              <button class="chip" data-service="冷氣清洗">冷氣清洗</button>
+              <button class="chip" data-service="洗衣機清洗">洗衣機清洗</button>
+              <button class="chip" data-service="小家電清洗">小家電清洗</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking">
+    <div class="wrap">
+      <div class="booking">
+        <span class="tag">ONLINE BOOKING</span>
+        <h2>線上預約估價，1 分鐘填好需求</h2>
+        <p class="sub">不用打電話、不用等回覆才知道下一步。填好需求，專人依你的空間與狀況確認方案與費用，事前確認、清楚透明。（此為預覽示範，表單不會真的送出）</p>
+        <div class="book-grid">
+          <form class="form-card" id="bookForm" novalidate>
+            <div class="field">
+              <label for="fService">服務類型</label>
+              <select id="fService">
+                <option>居家清潔</option><option>深度清潔</option><option>大掃除</option>
+                <option>裝潢細清</option><option>退租清潔</option><option>入住清潔</option><option>空屋清潔</option>
+                <option>居家收納</option><option>床墊除蟎</option>
+                <option>冷氣清洗</option><option>洗衣機清洗</option><option>小家電清洗</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fSize">房屋坪數</label>
+              <div class="range-row">
+                <input type="range" id="fSize" min="5" max="80" step="1" value="25" aria-describedby="sizeVal">
+                <span class="range-val" id="sizeVal">25 坪</span>
+              </div>
+            </div>
+            <div class="two">
+              <div class="field">
+                <label for="fArea">服務地區</label>
+                <select id="fArea">
+                  <option>台北市</option><option>新北市</option><option>桃園市</option><option>新竹市／縣</option>
+                  <option>其他地區（先詢問）</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fDate">希望日期</label>
+                <input type="date" id="fDate">
+              </div>
+            </div>
+            <div class="two">
+              <div class="field">
+                <label for="fTime">希望時段</label>
+                <select id="fTime">
+                  <option>上午</option><option>下午</option><option>晚上</option><option>皆可配合</option>
+                </select>
+              </div>
+              <fieldset class="field">
+                <legend>清潔人員偏好</legend>
+                <div class="seg" role="radiogroup" aria-label="清潔人員偏好">
+                  <label><input type="radio" name="gender" value="不指定" checked><span>不指定</span></label>
+                  <label><input type="radio" name="gender" value="指定女性"><span>女性</span></label>
+                  <label><input type="radio" name="gender" value="指定男性"><span>男性</span></label>
+                </div>
+              </fieldset>
+            </div>
+            <fieldset class="field" style="margin-bottom:4px">
+              <legend>加購服務（可複選）</legend>
+              <div class="addons">
+                <label><input type="checkbox" class="addon" value="床墊除蟎">🛏️ 床墊除蟎</label>
+                <label><input type="checkbox" class="addon" value="冷氣清洗">❄️ 冷氣清洗</label>
+                <label><input type="checkbox" class="addon" value="洗衣機清洗">🌀 洗衣機清洗</label>
+                <label><input type="checkbox" class="addon" value="居家收納">🗄️ 居家收納</label>
+              </div>
+            </fieldset>
+          </form>
+
+          <div>
+            <aside class="summary" id="summaryCard" aria-live="polite">
+              <h3>📋 你的需求摘要</h3>
+              <dl>
+                <div class="row"><dt>服務</dt><dd id="sService">居家清潔</dd></div>
+                <div class="row"><dt>坪數</dt><dd id="sSize">25 坪</dd></div>
+                <div class="row"><dt>地區</dt><dd id="sArea">台北市</dd></div>
+                <div class="row"><dt>日期</dt><dd id="sDate">尚未選擇</dd></div>
+                <div class="row"><dt>時段</dt><dd id="sTime">上午</dd></div>
+                <div class="row"><dt>人員</dt><dd id="sGender">不指定</dd></div>
+                <div class="row"><dt>加購</dt><dd id="sAddons">無</dd></div>
+                <div class="row"><dt>建議時數</dt><dd id="sHours">約 3–4 小時</dd></div>
+              </dl>
+              <p class="note">建議時數為示範估算；正式費用依實際空間與狀況，由專人事前確認後報價，清楚透明。</p>
+              <button class="btn btn-sun" id="submitBtn" type="button">送出預約需求</button>
+              <button class="btn btn-outline-w" id="copyBtn" type="button">複製需求摘要</button>
+            </aside>
+            <div class="done" id="doneCard" role="status">
+              <div class="big" aria-hidden="true">🎉</div>
+              <h3>需求已整理好！（示範）</h3>
+              <p>正式版送出後，PIKA 專人會與你確認方案與費用。這是你的需求摘要：</p>
+              <pre id="doneText"></pre>
+              <button class="btn btn-ghost" id="againBtn" type="button">再填一次</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">PROCESS</span>
+        <h2>預約到完成，四步驟搞定</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="num">01</div><h3>線上填需求</h3><p>選擇服務、坪數、地區與日期，1 分鐘完成，不用打電話排隊。</p></div>
+        <div class="step"><div class="num">02</div><h3>確認方案與費用</h3><p>專人依你的家庭空間與生活習慣安排方案，費用事前確認、清楚透明。</p></div>
+        <div class="step"><div class="num">03</div><h3>到府清潔</h3><p>可指定男性或女性清潔人員，重點處理廚房油污、浴室水垢與灰塵毛髮。</p></div>
+        <div class="step"><div class="num">04</div><h3>驗收與回饋</h3><p>完成後一起確認成果，有任何想調整的地方當場溝通。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">REVIEWS</span>
+        <h2>客戶怎麼說</h2>
+      </div>
+      <div class="review-grid">
+        <div class="score-card">
+          <div class="score">5.0</div>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>PRO360 平台評價<br>共 2 則</p>
+        </div>
+        <div class="quote-stack">
+          <div class="quote">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>評價原文正式版可串接 PRO360 即時顯示，讓新客戶第一眼就看到真實口碑。</p>
+            <span class="who">PRO360 客戶評價</span>
+          </div>
+          <div class="quote">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>正式版也可放 Google 商家評價與案場前後對照照，信任感直接拉滿。</p>
+            <span class="who">正式版可補上</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECRUIT -->
+  <section id="recruit">
+    <div class="wrap">
+      <div class="recruit">
+        <span class="tag">JOIN US</span>
+        <h2>清潔夥伴招募中，一起把家變乾淨</h2>
+        <p class="sub">基隆・台北・新北・桃園・新竹派案服務。沒經驗也能做，完整訓練帶你上手；寶媽、二度就業特別歡迎。</p>
+        <div class="perks">
+          <div class="perk"><div class="big">時薪 350 元</div><h3>能獨立接案後適用</h3><p>起薪依能力核定，越熟練越有價值。</p></div>
+          <div class="perk"><div class="big">獎金 20,000 元</div><h3>做滿 3 個月領取</h3><p>須符合領取條件，穩定做、穩定賺。</p></div>
+          <div class="perk"><div class="big">完整訓練</div><h3>沒經驗也能做</h3><p>從基礎帶你上手，不怕沒做過。</p></div>
+          <div class="perk"><div class="big">彈性派案</div><h3>寶媽二度就業歡迎</h3><p>依派案服務，兼顧家庭與收入。</p></div>
+        </div>
+        <button class="btn btn-sun" id="applyBtn" type="button">我要應徵夥伴 →</button>
+        <span style="margin-left:12px;color:#7a6a45;font-weight:700;font-size:.9rem">應徵表單連結正式版可補上</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>常見問題</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>服務地區有哪些？</summary>
+          <p class="a">目前服務台北、新北、桃園與新竹。其他地區歡迎先透過線上表單詢問，我們會確認是否能安排。</p>
+        </details>
+        <details>
+          <summary>費用怎麼計算？會不會事後加價？</summary>
+          <p class="a">費用依家庭空間、坪數與服務內容安排，服務前會先與你確認，清楚透明，不會事後才加價。</p>
+        </details>
+        <details>
+          <summary>可以指定男性或女性清潔人員嗎？</summary>
+          <p class="a">可以。預約時在表單勾選偏好即可，我們會依你的需求安排。</p>
+        </details>
+        <details>
+          <summary>第一次預約，要先準備什麼？</summary>
+          <p class="a">先想好希望的服務類型、坪數與日期，線上填好需求後，專人會再與你確認細節與方案。</p>
+        </details>
+        <details>
+          <summary>清潔用品和工具需要自己準備嗎？</summary>
+          <p class="a">正式版可補上用品與工具說明；預約確認時專人也會一併說明。</p>
+        </details>
+        <details>
+          <summary>想加入清潔夥伴，需要經驗嗎？</summary>
+          <p class="a">不需要。我們提供完整訓練帶你上手，能獨立接案後時薪 350 元，做滿 3 個月還有 20,000 元獎金（須符合領取條件）。寶媽與二度就業特別歡迎。</p>
+        </details>
+      </div>
+
+      <div class="contact" id="contact">
+        <h2>讓家，從今天開始變乾淨</h2>
+        <p>線上填好需求，專人確認方案與費用；或直接在社群上找我們，看真實案場與清潔職人日常。</p>
+        <div class="contact-grid">
+          <div><small>Threads</small><b><a href="https://www.threads.net/@pika.loveclean" target="_blank" rel="noopener">@pika.loveclean</a></b></div>
+          <div><small>LINE 官方帳號</small><b class="tbd">正式版可補上</b></div>
+          <div><small>聯絡電話</small><b class="tbd">正式版可補上</b></div>
+        </div>
+        <a class="btn btn-sun" href="#booking">立即線上預約估價</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>PIKA 喜潔淨</b>｜居家清潔・收納 — 清潔・收納・生活<br>
+    服務地區：台北・新北・桃園・新竹　·　官網預覽 Demo，內容依公開資訊整理，正式版可補上完整聯絡與報價資訊
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a class="btn btn-primary" href="#booking">🧹 線上預約估價</a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var toast = $('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2600);
+  }
+
+  var fService=$('fService'), fSize=$('fSize'), fArea=$('fArea'), fDate=$('fDate'), fTime=$('fTime');
+  // default date = 3 days from now (local)
+  var d = new Date(); d.setDate(d.getDate()+3);
+  fDate.value = d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  fDate.min = new Date().toISOString().slice(0,10);
+
+  function gender(){
+    var r = document.querySelector('input[name="gender"]:checked');
+    return r ? r.value : '不指定';
+  }
+  function addons(){
+    return Array.prototype.map.call(document.querySelectorAll('.addon:checked'), function(c){ return c.value; });
+  }
+  function fmtDate(v){
+    if(!v) return '尚未選擇';
+    var p = v.split('-');
+    return p[0]+'/'+Number(p[1])+'/'+Number(p[2]);
+  }
+  function hours(size, service, addonCount){
+    var base = size<=15?2 : size<=25?3 : size<=40?4 : size<=60?5 : 6;
+    if(service==='深度清潔'||service==='大掃除'||service==='裝潢細清'||service==='空屋清潔') base+=1;
+    if(service==='床墊除蟎'||service==='冷氣清洗'||service==='洗衣機清洗'||service==='小家電清洗') base=Math.max(1,Math.round(base/2));
+    base += addonCount;
+    return '約 '+base+'–'+(base+1)+' 小時';
+  }
+  function summaryText(){
+    var a = addons();
+    return '【PIKA 喜潔淨 預約需求】\n'
+      +'服務：'+fService.value+'\n'
+      +'坪數：'+fSize.value+' 坪\n'
+      +'地區：'+fArea.value+'\n'
+      +'日期：'+fmtDate(fDate.value)+'（'+fTime.value+'）\n'
+      +'人員：'+gender()+'\n'
+      +'加購：'+(a.length?a.join('、'):'無')+'\n'
+      +'建議時數：'+hours(Number(fSize.value), fService.value, a.length)+'（示範估算，正式費用事前確認）';
+  }
+  function update(){
+    $('sizeVal').textContent = fSize.value+' 坪';
+    $('sService').textContent = fService.value;
+    $('sSize').textContent = fSize.value+' 坪';
+    $('sArea').textContent = fArea.value;
+    $('sDate').textContent = fmtDate(fDate.value);
+    $('sTime').textContent = fTime.value;
+    $('sGender').textContent = gender();
+    var a = addons();
+    $('sAddons').textContent = a.length ? a.join('、') : '無';
+    $('sHours').textContent = hours(Number(fSize.value), fService.value, a.length);
+  }
+  [fService,fSize,fArea,fDate,fTime].forEach(function(el){
+    el.addEventListener('input', update);
+    el.addEventListener('change', update);
+  });
+  document.querySelectorAll('input[name="gender"], .addon').forEach(function(el){
+    el.addEventListener('change', update);
+  });
+  update();
+
+  // 摘要內容改變時輕輕彈一下
+  if('MutationObserver' in window){
+    document.querySelectorAll('.summary dd').forEach(function(dd){
+      var last = dd.textContent;
+      new MutationObserver(function(){
+        if(dd.textContent === last) return;
+        last = dd.textContent;
+        dd.classList.remove('bump'); void dd.offsetWidth; dd.classList.add('bump');
+      }).observe(dd, {childList:true});
+    });
+  }
+
+  // 捲動進場 + 評分數字跑動
+  if(document.documentElement.classList.contains('anim')){
+    var groups = '.trust>div,.sec-head,.svc,.booking,.step,.score-card,.quote,.recruit,.faq details,.contact';
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        io.unobserve(e.target);
+        e.target.classList.add('in');
+        if(e.target.classList.contains('score-card')) countUp(e.target.querySelector('.score'));
+        // 進場完成後移除 class，避免影響 hover 的轉場時間
+        setTimeout(function(){ e.target.classList.remove('reveal','in'); }, 1100);
+      });
+    }, {rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll(groups).forEach(function(el){
+      var i = Array.prototype.indexOf.call(el.parentNode.children, el);
+      if(!el.matches('.sec-head,.booking,.recruit,.contact')) el.style.setProperty('--rd', Math.min(i,5)*0.08+'s');
+      el.classList.add('reveal');
+      io.observe(el);
+    });
+  }
+  function countUp(el){
+    var end = parseFloat(el.textContent), t0;
+    requestAnimationFrame(function step(t){
+      t0 = t0 || t;
+      var p = Math.min((t-t0)/900, 1);
+      el.textContent = (end*(1-Math.pow(1-p,3))).toFixed(1);
+      if(p<1) requestAnimationFrame(step);
+    });
+  }
+
+  // service chips -> fill form + scroll
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      fService.value = chip.getAttribute('data-service');
+      update();
+      document.getElementById('booking').scrollIntoView({behavior:'smooth'});
+      showToast('已選擇「'+fService.value+'」，填好坪數與日期就能送出需求');
+    });
+  });
+
+  $('submitBtn').addEventListener('click', function(){
+    if(!fDate.value){ showToast('請先選擇希望日期'); fDate.focus(); return; }
+    $('doneText').textContent = summaryText();
+    $('summaryCard').style.display = 'none';
+    $('doneCard').classList.add('show');
+    $('doneCard').scrollIntoView({behavior:'smooth', block:'center'});
+  });
+  $('againBtn').addEventListener('click', function(){
+    $('doneCard').classList.remove('show');
+    $('summaryCard').style.display = '';
+  });
+  $('copyBtn').addEventListener('click', function(){
+    var text = summaryText();
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast('需求摘要已複製，可直接貼給客服'); },
+        function(){ showToast('複製失敗，請手動選取摘要文字'); });
+    } else {
+      showToast('此瀏覽器不支援自動複製');
+    }
+  });
+  $('applyBtn').addEventListener('click', function(){
+    showToast('示範頁面：正式版會連到夥伴應徵表單');
+    document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
